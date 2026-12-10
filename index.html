@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSH 插件 · AI 早茶 / Aegis 守门 / 赛博木鱼</title>
+<style>
+  :root { --bg:#f7f9fc; --card:#fff; --ink:#0f172a; --muted:#5b6b80; --line:#e3eaf3; --accent:#2563eb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  .shell { max-width:1040px; margin:0 auto; padding:56px 22px 72px; }
+  header { margin-bottom:44px; }
+  .eyebrow { font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:#7c8ba1; }
+  h1 { font-size:clamp(26px,4vw,40px); line-height:1.15; letter-spacing:-.02em; margin:14px 0 12px; }
+  .lede { max-width:62ch; color:var(--muted); font-size:15.5px; }
+  .plugins { display:grid; gap:26px; margin-top:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:0 10px 30px rgba(15,23,42,.06); }
+  .card img { display:block; width:100%; height:auto; background:#eef3f8; border-bottom:1px solid var(--line); }
+  .body { padding:20px 22px 22px; }
+  .row { display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  h2 { font-size:19px; letter-spacing:-.01em; }
+  h2 small { font-weight:500; color:#8494a8; font-size:12px; margin-left:6px; }
+  .desc { color:var(--muted); font-size:14px; margin-top:8px; }
+  .chips { display:flex; gap:7px; flex-wrap:wrap; margin-top:12px; }
+  .chip { font-size:11.5px; padding:3px 9px; border-radius:999px; background:#eef3fb; color:#42536b; }
+  code { font-family:"Cascadia Code",Consolas,monospace; font-size:12.5px; background:#f1f5fb; border:1px solid #e3eaf3; border-radius:7px; padding:2px 6px; }
+  .install { margin-top:14px; display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  footer { margin-top:48px; color:#8494a8; font-size:12.5px; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div class="eyebrow">DeepSeek Harness plugins · by krfenz</div>
+    <h1>三个小插件，各管一件事</h1>
+    <p class="lede">都装在工作区里，都不联网：一个用一页画布看 AI 新闻、一个替你看着危险的本地动作，一个只是让你点着玩。</p>
+  </header>
+
+  <main class="plugins">
+    <section class="card">
+      <img src="hero-ainews.gif" alt="AI 早茶：小肥鱼、新闻纸船与知识卡">
+      <div class="body">
+        <div class="row"><h2>AI 早茶 <small>dsh-ainews</small></h2><a href="https://github.com/krfenz/dsh-ainews">GitHub →</a></div>
+        <p class="desc">工作区里的 canvas：蓝色小肥鱼的水族箱，本周 AI 新闻是小纸船，每日知识卡贴在沙上。零 token 浏览，点标题复制关键词，点「译」才花一次调用。</p>
+        <div class="chips"><span class="chip">canvas 视图</span><span class="chip">5 个 RSS</span><span class="chip">0 token 浏览</span><span class="chip">可离线</span></div>
+        <div class="install"><code>dsh plugin --profile &lt;profile&gt; add @krfenz/dsh-ainews@2.1.5</code></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <img src="hero-aegis.gif" alt="Aegis 守门：dock 胶囊与治理面板">
+      <div class="body">
+        <div class="row"><h2>Aegis 守门 <small>dsh-aegis</small></h2><a href="https://github.com/krfenz/dsh-aegis">GitHub →</a></div>
+        <p class="desc">输入栏里的本地治理面板：危险动作门、循环熔断、每轮 git diff 审计、安全基线与会话检查点。零 HTTP、零网络，全部在本机。</p>
+        <div class="chips"><span class="chip">本地</span><span class="chip">零网络</span><span class="chip">8 个工具</span><span class="chip">/aegis 命令</span></div>
+        <div class="install"><code>dsh plugin --profile &lt;profile&gt; add dsh-aegis@1.2.2</code></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <img src="hero-gongde.gif" alt="赛博木鱼：敲一下功德 +1">
+      <div class="body">
+        <div class="row"><h2>赛博木鱼 <small>dsh-gongde</small></h2><a href="https://github.com/krfenz/dsh-gongde">GitHub →</a></div>
+        <p class="desc">输入栏里的一只木鱼：点一下，一声轻响，功德 +1。本地账本、连续天数与境界，不联网、不中断输入。</p>
+        <div class="chips"><span class="chip">本地账本</span><span class="chip">零网络</span><span class="chip">可离线</span></div>
+        <div class="install"><code>dsh plugin --profile &lt;profile&gt; add dsh-gongde@1.0.1</code></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>MIT · 源码在各自仓库 · 插件市场搜 krfenz</footer>
+</div>
+</body>
+</html>
